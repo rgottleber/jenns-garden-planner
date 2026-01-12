@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Pastel Colors */
+  --sage: #B8C5B0;
+  --blush: #F4D3D3;
+  --cream: #F5F1E8;
+  --lavender: #D4C5E2;
+  --peach: #FADDC4;
+  --terracotta: #D89B7D;
+  --forest: #6B8E6F;
+  --warm-gray: #8B8680;
+}
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-sage to-cream min-h-screen;
+    font-family: 'Inter', system-ui, sans-serif;
+    color: theme('colors.gray.800');
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Crimson Pro', Georgia, serif;
+    @apply text-forest;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-blush text-forest px-6 py-3 rounded-full shadow-soft hover:shadow-lifted transition-shadow font-medium;
+  }
+
+  .btn-secondary {
+    @apply bg-cream text-forest px-6 py-3 rounded-cozy shadow-soft hover:shadow-lifted transition-shadow;
+  }
+
+  .card {
+    @apply bg-cream rounded-cozy shadow-soft p-6 hover:shadow-lifted transition-shadow;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2 rounded-cozy border border-sage focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/20;
+  }
+}
